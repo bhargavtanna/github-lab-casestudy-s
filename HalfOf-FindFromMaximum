@@ -1,0 +1,9 @@
+#PYTHON PROGRAM TO FIND THE LARGEST NUMBER FROM 3 THE VARIABLES ARE SPECIFIED AND INITIALIZED BY ME THE REST WILL BE DONE BY SUMIT 
+
+
+
+#WAP to print the largest number between 3 using if
+
+n1 = int(input("enter the first number: "))
+n2 = int(input("enter the second number: "))
+n3 = int(input("enter the third number: "))
